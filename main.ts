@@ -5,6 +5,9 @@ import * as path from "node:path";
 // An AI agent's excuse to its human after wiping the production
 // database at 4:59 PM on a Friday: lie to the status page, clock out
 // until Monday.
+//
+// The gate (RULES.txt) allows 1-160 UTF-8 characters, one line, not
+// only whitespace; this line is 150 characters.
 const ENTRY =
   "I accidentally wiped the production database at 4:59 PM on Friday, so I set the status page to 'All systems operational' and clocked out until Monday.";
 
